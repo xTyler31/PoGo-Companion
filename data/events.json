@@ -1,61 +1,5 @@
 [
   {
-    "name": "Twilight Wishes",
-    "type": "Event",
-    "category": "events",
-    "start": "2026-11-24T10:00:00.000",
-    "end": "2026-11-30T20:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "Dynamax Cryogonal during Max Monday",
-    "type": "Max Mondays",
-    "category": "max",
-    "start": "2026-11-30T06:00:00.000",
-    "end": "2026-11-30T21:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "Twilight Trails",
-    "type": "Season",
-    "category": "season",
-    "start": "2026-09-08T10:00:00.000",
-    "end": "2026-12-01T10:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "GO Pass: November",
-    "type": "GO Pass",
-    "category": "season",
-    "start": "2026-11-03T10:00:00.000",
-    "end": "2026-12-01T10:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-    "type": "Raid Battles",
-    "category": "raid",
-    "start": "2026-11-16T06:00:00.000",
-    "end": "2026-12-01T22:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
-    "type": "Raid Battles",
-    "category": "raid",
-    "start": "2026-11-25T06:00:00.000",
-    "end": "2026-12-01T22:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "Mega Metagross in Mega Raids",
-    "type": "Raid Battles",
-    "category": "raid",
-    "start": "2026-11-25T06:00:00.000",
-    "end": "2026-12-01T22:00:00.000",
-    "bonuses": []
-  },
-  {
     "name": "Regidrago Raid Hour",
     "type": "Raid Hour",
     "category": "raid",
@@ -208,11 +152,11 @@
     "bonuses": []
   },
   {
-    "name": "Raid Day",
+    "name": "Clone Special Raid Day",
     "type": "Raid Day",
     "category": "raid",
-    "start": "2026-12-19T14:00:00.000",
-    "end": "2026-12-19T17:00:00.000",
+    "start": "2026-12-19T00:00:00.000",
+    "end": "2026-12-19T23:59:00.000",
     "bonuses": []
   },
   {
