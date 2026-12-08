@@ -1,21 +1,5 @@
 [
   {
-    "name": "Tropical Paradise",
-    "type": "Event",
-    "category": "events",
-    "start": "2026-12-01T10:00:00.000",
-    "end": "2026-12-07T20:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "Dynamax Deino during Max Monday",
-    "type": "Max Mondays",
-    "category": "max",
-    "start": "2026-12-07T06:00:00.000",
-    "end": "2026-12-07T21:00:00.000",
-    "bonuses": []
-  },
-  {
     "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
     "type": "GO Battle League",
     "category": "gbl",
@@ -40,7 +24,7 @@
     "bonuses": []
   },
   {
-    "name": "Unannounced Raid Hour",
+    "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
     "type": "Raid Hour",
     "category": "raid",
     "start": "2026-12-09T18:00:00.000",
