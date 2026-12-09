@@ -1,37 +1,5 @@
 [
   {
-    "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
-    "type": "GO Battle League",
-    "category": "gbl",
-    "start": "2026-12-01T21:00:00.000Z",
-    "end": "2026-12-08T21:00:00.000Z",
-    "bonuses": []
-  },
-  {
-    "name": "Mega Slowbro in Mega Raids",
-    "type": "Raid Battles",
-    "category": "raid",
-    "start": "2026-12-02T06:00:00.000",
-    "end": "2026-12-08T22:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "Regidrago in 5-star Raid Battles",
-    "type": "Raid Battles",
-    "category": "raid",
-    "start": "2026-12-02T06:00:00.000",
-    "end": "2026-12-08T22:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
-    "type": "Raid Hour",
-    "category": "raid",
-    "start": "2026-12-09T18:00:00.000",
-    "end": "2026-12-09T19:00:00.000",
-    "bonuses": []
-  },
-  {
     "name": "Starly Spotlight Hour",
     "type": "Pokémon Spotlight Hour",
     "category": "spotlight",
