@@ -1,13 +1,5 @@
 [
   {
-    "name": "Starly Spotlight Hour",
-    "type": "Pokémon Spotlight Hour",
-    "category": "spotlight",
-    "start": "2026-12-10T18:00:00.000",
-    "end": "2026-12-10T19:00:00.000",
-    "bonuses": []
-  },
-  {
     "name": "December Community Day 2026",
     "type": "Community Day",
     "category": "community",
