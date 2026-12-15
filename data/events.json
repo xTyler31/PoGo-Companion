@@ -1,21 +1,5 @@
 [
   {
-    "name": "Pokémon Champions Celebration Event 2026",
-    "type": "Event",
-    "category": "events",
-    "start": "2026-12-08T10:00:00.000",
-    "end": "2026-12-14T20:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "Dynamax Eevee during Max Monday",
-    "type": "Max Mondays",
-    "category": "max",
-    "start": "2026-12-14T06:00:00.000",
-    "end": "2026-12-14T21:00:00.000",
-    "bonuses": []
-  },
-  {
     "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
     "type": "GO Battle League",
     "category": "gbl",
@@ -200,7 +184,7 @@
     "bonuses": []
   },
   {
-    "name": "January Community Day Classic",
+    "name": "Treecko Community Day Classic",
     "type": "Community Day",
     "category": "community",
     "start": "2027-01-02T14:00:00.000",
