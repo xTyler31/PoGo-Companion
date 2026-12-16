@@ -104,6 +104,14 @@
     "bonuses": []
   },
   {
+    "name": "Holiday Gift Timed Research",
+    "type": "Timed Research",
+    "category": "research",
+    "start": "2026-12-25T00:00:00.000",
+    "end": "2026-12-28T20:00:00.000",
+    "bonuses": []
+  },
+  {
     "name": "Dynamax Magikarp during Max Monday",
     "type": "Max Mondays",
     "category": "max",
@@ -165,6 +173,14 @@
     "category": "community",
     "start": "2027-01-02T14:00:00.000",
     "end": "2027-01-02T17:00:00.000",
+    "bonuses": []
+  },
+  {
+    "name": "Earn XP Every Day",
+    "type": "Timed Research",
+    "category": "research",
+    "start": "2026-12-15T10:00:00.000",
+    "end": "2027-01-03T10:00:00.000",
     "bonuses": []
   },
   {
@@ -304,7 +320,7 @@
     "bonuses": []
   },
   {
-    "name": "January Community Day",
+    "name": "Charcadet Community Day",
     "type": "Community Day",
     "category": "community",
     "start": "2027-01-16T14:00:00.000",
