@@ -1,21 +1,5 @@
 [
   {
-    "name": "Ho-Oh Raid Hour",
-    "type": "Raid Hour",
-    "category": "raid",
-    "start": "2026-12-16T18:00:00.000",
-    "end": "2026-12-16T19:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "Minior Showers: Geminids 2026",
-    "type": "Event",
-    "category": "events",
-    "start": "2026-12-11T17:00:00.000",
-    "end": "2026-12-16T23:59:00.000",
-    "bonuses": []
-  },
-  {
     "name": "Bergmite Spotlight Hour",
     "type": "Pokémon Spotlight Hour",
     "category": "spotlight",
