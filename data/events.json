@@ -1,13 +1,5 @@
 [
   {
-    "name": "Bergmite Spotlight Hour",
-    "type": "Pokémon Spotlight Hour",
-    "category": "spotlight",
-    "start": "2026-12-17T18:00:00.000",
-    "end": "2026-12-17T19:00:00.000",
-    "bonuses": []
-  },
-  {
     "name": "Clone Special Raid Day",
     "type": "Raid Day",
     "category": "raid",
@@ -147,7 +139,7 @@
     "name": "Pokémon GO and Duolingo Timed Research",
     "type": "Timed Research",
     "category": "research",
-    "start": "2026-11-17T10:00:00.000",
+    "start": "2026-11-17T01:00:00.000Z",
     "end": "2026-12-31T23:59:00.000",
     "bonuses": []
   },
@@ -240,7 +232,7 @@
     "bonuses": []
   },
   {
-    "name": "Super Mega Raid Day",
+    "name": "Froslass Super Mega Raid Day",
     "type": "Raid Day",
     "category": "raid",
     "start": "2027-01-09T14:00:00.000",
@@ -309,6 +301,14 @@
     "category": "community",
     "start": "2027-01-16T14:00:00.000",
     "end": "2027-01-16T17:00:00.000",
+    "bonuses": []
+  },
+  {
+    "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
+    "type": "Max Battles",
+    "category": "max",
+    "start": "2027-01-17T14:00:00.000",
+    "end": "2027-01-17T17:00:00.000",
     "bonuses": []
   },
   {
