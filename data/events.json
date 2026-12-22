@@ -1,21 +1,5 @@
 [
   {
-    "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-    "type": "Choose Your Path",
-    "category": "events",
-    "start": "2026-12-15T10:00:00.000",
-    "end": "2026-12-21T20:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "Dynamax Alolan Sandshrew during Max Monday",
-    "type": "Max Mondays",
-    "category": "max",
-    "start": "2026-12-21T06:00:00.000",
-    "end": "2026-12-21T21:00:00.000",
-    "bonuses": []
-  },
-  {
     "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
     "type": "GO Battle League",
     "category": "gbl",
@@ -352,7 +336,7 @@
     "bonuses": []
   },
   {
-    "name": "Max Battle Day",
+    "name": "Gigantamax Toxtricity Max Battle Day",
     "type": "Max Battles",
     "category": "max",
     "start": "2027-01-23T14:00:00.000",
