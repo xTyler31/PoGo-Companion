@@ -1,13 +1,5 @@
 [
   {
-    "name": "Chingling Hatch Day",
-    "type": "Event",
-    "category": "events",
-    "start": "2026-12-26T11:00:00.000",
-    "end": "2026-12-26T17:00:00.000",
-    "bonuses": []
-  },
-  {
     "name": "Winter Holiday 2026",
     "type": "Event",
     "category": "events",
