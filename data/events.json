@@ -1,29 +1,5 @@
 [
   {
-    "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-    "type": "GO Battle League",
-    "category": "gbl",
-    "start": "2026-12-22T21:00:00.000Z",
-    "end": "2026-12-29T21:00:00.000Z",
-    "bonuses": []
-  },
-  {
-    "name": "Lugia in 5-star Raid Battles",
-    "type": "Raid Battles",
-    "category": "raid",
-    "start": "2026-12-23T06:00:00.000",
-    "end": "2026-12-29T22:00:00.000",
-    "bonuses": []
-  },
-  {
-    "name": "Mega Glalie in Mega Raids",
-    "type": "Raid Battles",
-    "category": "raid",
-    "start": "2026-12-23T06:00:00.000",
-    "end": "2026-12-29T22:00:00.000",
-    "bonuses": []
-  },
-  {
     "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
     "type": "Raid Hour",
     "category": "raid",
