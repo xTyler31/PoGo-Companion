@@ -1,13 +1,5 @@
 [
   {
-    "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
-    "type": "Raid Hour",
-    "category": "raid",
-    "start": "2026-12-30T18:00:00.000",
-    "end": "2026-12-30T19:00:00.000",
-    "bonuses": []
-  },
-  {
     "name": "Plusle and Minun Spotlight Hour",
     "type": "Pokémon Spotlight Hour",
     "category": "spotlight",
